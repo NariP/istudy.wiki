@@ -11,3 +11,6 @@
 | style: | styling UI|
 | config: | add or change setting|
 | etc: | change something doesn't related to logic|
+
+- commit message example
+> config: Prettier setting (#12)
